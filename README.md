@@ -5,7 +5,6 @@
 A haunted manor has risen over the jungle and its ghosts are flooding the old streets of Havana. Walk the city, throw smoke magic with a clenched fist, raise a shield with your palms, and watch the walls burst apart when a spell goes wide.
 
 > Kiroween 2026 · Category: **Costume Contest**
-> 🎥 Demo video: `<YouTube link>` · 🕹️ Play: `<live URL>`
 
 ![Hollow Havana](thumbnail.jpg)
 
